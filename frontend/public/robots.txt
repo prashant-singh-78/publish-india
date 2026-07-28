@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://publishindia.com/sitemap.xml
